@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+        <div class="container">
+        <section class="form-section">
+            <h2>Novo Cadastro</h2>
+            <form id="cadastroForm">
+                <div class="input-group">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" placeholder="Digite seu nome" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="dataNascimento">Data de Nascimento</label>
+                    <input type="date" id="dataNascimento">
+                </div>
+
+                <div class="input-group">
+                    <label for="profissao">Profissão</label>
+                    <input type="text" id="profissao" placeholder="Ex: Desenvolvedor">
+                </div>
+
+                <div class="input-group">
+                    <label for="foto">URL da Foto</label>
+                    <input type="url" id="foto" placeholder="https://linkdafoto.com/imagem.jpg">
+                </div>
+
+                <button type="submit" id="btnCadastrar">Cadastrar</button>
+            </form>
+        </section>
+
+        <hr>
+
+        <section class="cards-section">
+            <h2>Profissionais Cadastrados</h2>
+            <div id="containerCards" class="cards-container">
+                </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
